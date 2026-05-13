@@ -1,0 +1,19 @@
+# Anchor Profile
+# Copy this file to profile.yml and fill in your details.
+# This file is in the USER LAYER and will never be overwritten by updates.
+
+user:
+  name: ""                    # Your name (optional but recommended)
+  created: ""                 # ISO date when you set up anchor (auto-filled)
+
+project:
+  path: ""                    # Absolute path to your project root
+  # This is where anchor reads project.md and skills.md from:
+  # {path}/anchor/project.md
+  # {path}/anchor/skills.md
+  # This is also where anchor scaffolds code into.
+
+# Session preferences (optional)
+session:
+  topics_per_session: 1-2     # How many topics to cover per session
+  scaffold_by_default: true   # Auto-scaffold after Socratic gate (false = ask first)

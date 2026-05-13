@@ -1,0 +1,15 @@
+# Anchor Profile
+
+user:
+  name: "Varun"
+  created: "2026-05-12"
+
+project:
+  path: "C:/Users/varun/Projects/test_proj"
+  # anchor reads from: C:/Users/varun/Projects/test_proj/anchor/project.md
+  # anchor reads from: C:/Users/varun/Projects/test_proj/anchor/skills.md
+  # anchor scaffolds code into: C:/Users/varun/Projects/test_proj/
+
+session:
+  topics_per_session: 1-2
+  scaffold_by_default: true

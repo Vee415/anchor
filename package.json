@@ -1,0 +1,17 @@
+{
+  "name": "anchor",
+  "version": "0.1.0",
+  "description": "Socratic learn-before-you-build agent -- confront concepts, scaffold code, track understanding",
+  "type": "module",
+  "scripts": {
+    "doctor": "node doctor.mjs",
+    "validate": "node validate-project.mjs",
+    "session-index": "node session-index.mjs",
+    "update-check": "node update-system.mjs check",
+    "update-apply": "node update-system.mjs apply",
+    "update-rollback": "node update-system.mjs rollback"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
